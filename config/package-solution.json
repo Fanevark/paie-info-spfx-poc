@@ -1,0 +1,39 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "paie-info-spfx-client-side-solution",
+    "id": "80cf2256-34fa-4002-bb4a-03495ff15751",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.24.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "paie-info-spfx description"
+      },
+      "longDescription": {
+        "default": "paie-info-spfx description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "paie-info-spfx Feature",
+        "description": "The feature that activates elements of the paie-info-spfx solution.",
+        "id": "1d3ce5fb-caed-4e13-ac89-82092ba853b0",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/paie-info-spfx.sppkg"
+  }
+}

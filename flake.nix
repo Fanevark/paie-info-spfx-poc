@@ -8,20 +8,24 @@
   outputs = { self , nixpkgs ,... }: let
     # system should match the system you are running on
     system = "x86_64-linux";
+    pkgs = import nixpkgs { inherit system; };
   in {
-    devShells."${system}".default = let
-      pkgs = import nixpkgs { inherit system; };
-    in pkgs.mkShell {
-      # create an environment with nodejs, pnpm, and yarn
-      packages = with pkgs; [
-        nodejs_26
-        pnpm
-        (yarn.override { nodejs = nodejs_26; })
-      ];
+    devShells.${system}.default = pkgs.mkShell {
+    packages = with pkgs; [
+      nodejs_26
+    ];
 
-      shellHook = ''
-        echo "node `node --version`"
-      '';
+    shellHook = ''
+      export NPM_CONFIG_PREFIX="$PWD/.npm-global"
+      export NPM_CONFIG_CACHE="$PWD/.npm-cache"
+      export PATH="$NPM_CONFIG_PREFIX/bin:$PATH"
+
+      mkdir -p "$NPM_CONFIG_PREFIX" "$NPM_CONFIG_CACHE"
+
+      echo "SPFx development environment"
+      echo "Node: $(node --version)"
+      echo "npm:  $(npm --version)"
+    '';
     };
   };
 }

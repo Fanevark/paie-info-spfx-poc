@@ -1,0 +1,142 @@
+.documentUpload {
+  max-width: 480px;
+  padding: 24px;
+  border-radius: 8px;
+  border: 1px solid "[theme:neutralLighter, default: #edebe9]";
+  border: 1px solid var(--neutralLighter);
+  background-color: "[theme:bodyBackground, default: #ffffff]";
+  background-color: var(--bodyBackground);
+  color: "[theme:bodyText, default: #323130]";
+  color: var(--bodyText);
+}
+
+.title {
+  margin: 0 0 4px;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.subtitle {
+  margin: 0 0 12px;
+  font-size: 13px;
+  color: "[theme:neutralSecondary, default: #605e5c]";
+  color: var(--neutralSecondary);
+}
+
+.submittedBy {
+  margin: 0 0 16px;
+  font-size: 12px;
+  color: "[theme:neutralSecondary, default: #605e5c]";
+  color: var(--neutralSecondary);
+}
+
+.messageBar {
+  margin-bottom: 16px;
+}
+
+.dropzone {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 32px 16px;
+  border: 1px dashed "[theme:neutralTertiary, default: #a19f9d]";
+  border: 1px dashed var(--neutralTertiary);
+  border-radius: 4px;
+  text-align: center;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+
+  &.dragging {
+    border-color: "[theme:themePrimary, default: #0078d4]";
+    border-color: var(--themePrimary);
+    background-color: "[theme:neutralLighter, default: #edebe9]";
+    background-color: var(--neutralLighter);
+  }
+}
+
+.dropzoneIcon {
+  font-size: 32px;
+  color: "[theme:themePrimary, default: #0078d4]";
+  color: var(--themePrimary);
+}
+
+.dropzoneHint {
+  font-size: 12px;
+  color: "[theme:neutralSecondary, default: #605e5c]";
+  color: var(--neutralSecondary);
+}
+
+.fileCount {
+  margin: 16px 0 0;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.fileList {
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 0;
+}
+
+.fileRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid "[theme:bodyDivider, default: #edebe9]";
+  border-bottom: 1px solid var(--bodyDivider);
+
+  &:last-child {
+    border-bottom: none;
+  }
+}
+
+.fileIcon {
+  font-size: 20px;
+  flex-shrink: 0;
+  color: "[theme:themePrimary, default: #0078d4]";
+  color: var(--themePrimary);
+}
+
+.fileInfo {
+  flex: 1;
+  min-width: 0;
+}
+
+.fileName {
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.fileSize {
+  font-size: 12px;
+  color: "[theme:neutralSecondary, default: #605e5c]";
+  color: var(--neutralSecondary);
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.trustNote {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  margin: 16px 0 0;
+  font-size: 12px;
+  color: "[theme:neutralSecondary, default: #605e5c]";
+  color: var(--neutralSecondary);
+}
+
+.trustIcon {
+  flex-shrink: 0;
+  margin-top: 1px;
+  color: "[theme:themePrimary, default: #0078d4]";
+  color: var(--themePrimary);
+}

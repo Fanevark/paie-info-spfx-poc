@@ -1,0 +1,21 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "useGulp": false,
+    "plusBeta": false,
+    "isCreatingSolution": false,
+    "nodeVersion": "26.14.0",
+    "sdksVersions": {},
+    "version": "1.24.1",
+    "libraryName": "paie-info-spfx",
+    "libraryId": "80cf2256-34fa-4002-bb4a-03495ff15751",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "paie-info-spfx",
+    "solutionShortDescription": "paie-info-spfx description",
+    "skipFeatureDeployment": true,
+    "componentType": "webpart",
+    "template": "react",
+    "componentName": "DocumentUpload",
+    "componentDescription": "Formulaire de soumission de documents de paie"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  // The SharePoint Online hosted workbench (/_layouts/15/workbench.aspx) is deprecated
+  // and unreliable for loading local manifests (see README.md Troubleshooting section).
+  // Debug against a real modern page instead; update "url" below to your site/page.
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "SharePoint page",
+      "type": "msedge",
+      "request": "launch",
+      "url": "https://infopayroll.sharepoint.com/sites/CLI-0000/SitePages/Document%20Submission.aspx?loadSPFX=true&debugManifestsFile=https://localhost:4321/temp/build/manifests.js",
+      "webRoot": "${workspaceRoot}",
+      "sourceMaps": true,
+      "sourceMapPathOverrides": {
+        "webpack:///.././src/*": "${webRoot}/src/*",
+        "webpack:///../../../src/*": "${webRoot}/src/*",
+        "webpack:///../../../../src/*": "${webRoot}/src/*",
+        "webpack:///../../../../../src/*": "${webRoot}/src/*"
+      }
+    }
+  ]
+}
